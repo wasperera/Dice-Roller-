@@ -1,0 +1,61 @@
+body {
+    background-image: url(./assets/wp/1717390.webp);
+    background-size: cover;
+    background-repeat: no-repeat;
+    backdrop-filter: blur(2px);
+}
+    
+#parent {
+    display: flex;
+    align-items: center;
+    height: 100vh;
+}   
+    
+#dice-roller {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    margin:auto;
+    background-color: rgba(64, 126, 184, 0.336);
+    max-width: 500px;
+    padding:50px;
+    border-radius: 10px;
+    
+}
+
+#myLabel {
+    font-size: 1.2em;
+    font-weight: bold;
+    color:rgba(212, 193, 193, 0.87)
+}
+
+h1 {
+    color: rgba(233, 235, 240, 0.863);
+}
+
+#myInput {
+    border-color: rgba(0, 0, 0, 0.719);
+    border-radius: 5px;
+    text-align: center;
+    font-size: 1.3em;;
+}
+
+#rollButton {
+    background-color: rgba(0, 123, 255, 0.8);
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    font-size: 1em;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#rollButton:hover {
+    background-color: rgba(0, 123, 255, 1);
+}
+
+#result {
+    font-size: 1.5em;
+    font-weight: bold;
+    margin-top: 15px;
+    color: rgba(255, 255, 255, 0.781);
+}
